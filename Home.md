@@ -9,17 +9,6 @@ This repository is a dedicated collection of scripts for Proxmox Virtual Environ
 ### VM Installation Scripts
 These scripts automate the process of setting up different types of virtual machines in Proxmox. This includes downloading, decompressing, and configuring VM images.
 
-#### DietPi VM Installer
-This script automates the process of setting up a DietPi virtual machine in a Proxmox environment. It handles the download, decompression, and configuration of the DietPi image for Proxmox.
-
-#### Quick Installation
-To run the DietPi VM installer script directly from GitHub, use the following command:
-
-```sh
-bash <(curl -sSfL https://github.com/limehawk/proxmox-scripts/blob/main/scripts/dietpi-install.sh)
-```
-
-
 ### Software Installation Scripts
 Scripts for automating the installation of various software on Proxmox VMs. These scripts help in quickly setting up and configuring software within the VMs.
 
