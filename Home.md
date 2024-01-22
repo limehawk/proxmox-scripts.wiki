@@ -9,7 +9,7 @@ This repository is a dedicated collection of scripts for Proxmox Virtual Environ
 ### VM Installation Scripts
 These scripts automate the process of setting up different types of virtual machines in Proxmox. This includes downloading, decompressing, and configuring VM images.
 
-### Software Installation Scripts
+### Container Installation Scripts
 Scripts for automating the installation of various software on Proxmox VMs. These scripts help in quickly setting up and configuring software within the VMs.
 
 ### Server Maintenance Scripts
