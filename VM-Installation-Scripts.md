@@ -9,3 +9,4 @@ bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/mai
 ```sh
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-install.sh)
 ```
+---
