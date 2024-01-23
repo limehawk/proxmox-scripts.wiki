@@ -4,7 +4,7 @@ This script automates the process of setting up a DietPi virtual machine in a Pr
 ```sh
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/dietpi-install.sh)
 ```
-
+---
 ### 3CX SBC Installer
 ```sh
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-install.sh)
