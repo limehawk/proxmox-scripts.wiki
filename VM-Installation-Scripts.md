@@ -7,3 +7,8 @@ To run the DietPi VM installer script directly from GitHub, use the following co
 ```sh
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/dietpi-install.sh)
 ```
+
+### #CX SBC Installer
+```sh
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-install.sh)
+```
