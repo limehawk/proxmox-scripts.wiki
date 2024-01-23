@@ -4,6 +4,7 @@ This script automates the process of setting up a DietPi virtual machine in a Pr
 ```sh
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/dietpi-bookworm-install.sh)
 ```
+
 ```sh
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/dietpi-bullseye-install.sh)
 ```
