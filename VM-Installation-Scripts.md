@@ -25,30 +25,67 @@ bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/mai
 
 ---
 
-## 3CX SBC Installer
+## 3CX SBC VM Provisioner
 
-Installs the 3CX Session Border Controller on a Debian 12 VM.
+Creates a complete VM for 3CX Session Border Controller on Proxmox.
+
+```sh
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-vm.sh)
+```
+
+**Installation Methods:**
+
+| Method | Description |
+|--------|-------------|
+| **Official ISO** | Downloads 3CX Debian 12 ISO, creates VM with ISO attached. Manual setup but guaranteed compatibility. |
+| **Automated** | Debian 12 cloud image with cloud-init. 3CX SBC auto-installs on first boot. |
+| **DietPi** | Launches DietPi installer, provides commands to install 3CX manually. |
+
+**Features:**
+- Three installation methods to choose from
+- Automatic VMID assignment
+- Configurable RAM, CPU, storage, network
+- Cloud-init auto-configuration (automated method)
+- VM description with documentation links
+
+**Requirements:**
+- Run on Proxmox host
+- Storage available for VM disk
+- Network connectivity
+
+**After Installation:**
+1. Get your Provisioning URL and Auth Key from 3CX Management Console
+2. Configure with `3cxsbc --config` or edit `/etc/3cxsbc.conf`
+
+---
+
+## 3CX SBC Manager (In-VM)
+
+Install or upgrade 3CX SBC on an existing Debian 12 system.
 
 > **Warning:** Run this INSIDE your VM, not on the Proxmox host!
 
 ```sh
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-install.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc.sh)
 ```
 
 **Features:**
-- Checks for Debian 12+ (required by 3CX)
-- Modern GPG key handling (no deprecated apt-key)
-- Automatic repository setup
-- Service verification
+- Detects if 3CX SBC is already installed
+- Install fresh or upgrade existing installation
+- Automatic backup of configuration before upgrade
+- Migrates from legacy apt-key to modern GPG keyring
+- Updates repository URL if using deprecated endpoints
 
-**Requirements:**
-- Debian 12 Bookworm or later
-- Root access
-- Network connectivity
+**Usage:**
 
-**After installation:**
-1. Get your Provisioning URL and Auth Key from 3CX Management Console
-2. Configure at `/etc/3cxsbc.conf` or use `3cxsbc --config`
+```sh
+# Interactive mode
+sudo bash 3cx-sbc.sh
+
+# Direct install/upgrade
+sudo bash 3cx-sbc.sh install
+sudo bash 3cx-sbc.sh upgrade
+```
 
 ---
 
