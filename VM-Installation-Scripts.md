@@ -30,7 +30,7 @@ bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/mai
 Creates a complete VM for 3CX Session Border Controller on Proxmox.
 
 ```sh
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-vm.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx_sbc_vm.sh)
 ```
 
 **Installation Methods:**
@@ -66,7 +66,7 @@ Install or upgrade 3CX SBC on an existing Debian 12 system.
 > **Warning:** Run this INSIDE your VM, not on the Proxmox host!
 
 ```sh
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx_sbc_manager.sh)
 ```
 
 **Features:**
@@ -80,11 +80,11 @@ bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/mai
 
 ```sh
 # Interactive mode
-sudo bash 3cx-sbc.sh
+sudo bash 3cx_sbc_manager.sh
 
 # Direct install/upgrade
-sudo bash 3cx-sbc.sh install
-sudo bash 3cx-sbc.sh upgrade
+sudo bash 3cx_sbc_manager.sh install
+sudo bash 3cx_sbc_manager.sh upgrade
 ```
 
 ---
@@ -94,7 +94,7 @@ sudo bash 3cx-sbc.sh upgrade
 Automates Proxmox VE updates with safe VM shutdown and optional reboot.
 
 ```sh
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/proxmox-updater.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/proxmox_updater.sh)
 ```
 
 **Features:**

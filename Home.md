@@ -9,9 +9,9 @@ A collection of scripts for Proxmox Virtual Environment (PVE).
 | Script | Description |
 |--------|-------------|
 | **dietpi-install.sh** | Interactive DietPi VM installer with OS selector |
-| **3cx-sbc-vm.sh** | 3CX SBC VM provisioner (ISO, automated, or DietPi base) |
-| **3cx-sbc.sh** | 3CX SBC installer/upgrader (run inside VM) |
-| **proxmox-updater.sh** | Automated Proxmox updates with safe VM shutdown |
+| **3cx_sbc_vm.sh** | 3CX SBC VM provisioner (ISO, automated, or DietPi base) |
+| **3cx_sbc_manager.sh** | 3CX SBC installer/upgrader (run inside VM) |
+| **proxmox_updater.sh** | Automated Proxmox updates with safe VM shutdown |
 
 ## Quick Start
 
@@ -22,13 +22,13 @@ Run scripts directly from your Proxmox shell:
 bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/dietpi-install.sh)
 
 # 3CX SBC VM Provisioner (creates VM on Proxmox host)
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc-vm.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx_sbc_vm.sh)
 
 # 3CX SBC Manager (run inside existing VM)
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx-sbc.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/3cx_sbc_manager.sh)
 
 # Proxmox Updater
-bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/proxmox-updater.sh)
+bash <(curl -sSfL https://raw.githubusercontent.com/limehawk/proxmox-scripts/main/scripts/proxmox_updater.sh)
 ```
 
 ## Script Sources
